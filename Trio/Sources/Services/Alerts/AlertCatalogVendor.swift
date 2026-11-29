@@ -50,6 +50,7 @@ extension Alert {
         // under the `trio.therapyProfiles` manager identifier.
         case profileSwitched
         case scheduledProfileSwitchNotDone
+        case profilesNotActivatable
         // Glooko service concepts, surfaced through `TrioAlertManager` via
         // `GlookoManager.issueAlert(_:)`.
         case glookoLoginRequired
@@ -96,6 +97,7 @@ extension Alert {
             case .scheduledProfileSwitchNotDone: return String(localized: "Scheduled Switch Not Done")
             case .glookoLoginRequired: return String(localized: "Glooko Login Required")
             case .glookoUploadsFailing: return String(localized: "Glooko Uploads Failing")
+            case .profilesNotActivatable: return String(localized: "Profiles Need Attention")
             case .unspecified: return ""
             }
         }
