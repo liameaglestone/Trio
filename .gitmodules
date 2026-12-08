@@ -65,7 +65,7 @@
 [submodule "TandemKit"]
 	path = TandemKit
 	url = https://github.com/jwoglom/TandemKit.git
-	branch = next-dev
+	branch = dev
 [submodule "GlookoServiceKit"]
 	path = GlookoServiceKit
 	url = https://github.com/nightscout/GlookoServiceKit.git
